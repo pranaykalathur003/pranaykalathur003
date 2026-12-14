@@ -32,3 +32,4 @@ Seeking entry-level Data Analyst and Business Intelligence opportunities where I
 
 🌐 Connect With Me
 https://www.linkedin.com/in/pranay-kalathur-879baa300
+GMail-kalathurpranay@gmail.com
