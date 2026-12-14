@@ -31,5 +31,7 @@ I am passionate about transforming raw data into meaningful insights that suppor
 Seeking entry-level Data Analyst and Business Intelligence opportunities where I can apply my analytical and problem-solving skills.
 
 🌐 Connect With Me
+
 https://www.linkedin.com/in/pranay-kalathur-879baa300
-GMail-kalathurpranay@gmail.com
+
+kalathurpranay@gmail.com
